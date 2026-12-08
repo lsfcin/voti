@@ -2,18 +2,9 @@
 > Political alignment tool comparing user answers to real deputy voting records — ARCHIVED as a spec
 > goal: [startapps](../../brain/goals/startapps.md)
 
-**Archived 2026-07-30. There is no code here.** The implementation was deleted deliberately; the
-project will be rebuilt from scratch when it comes up again.
-
-Everything worth keeping is in [SPECS.md](SPECS.md): the idea, the discrimination-score algorithm
-that decides *which* votes are worth asking about, the data model, the concordance matrix, and the
-seven defects that made a rewrite the right call rather than a refactor.
-
-The deleted implementation and its 54 MB scraped dataset are in git history — last code commit
-`d43c28c`. `git show d43c28c:src/lib/votingAnalyzer.ts` still works.
-
-Nothing here is loaded by any flow or skill. Do not restore the code to "fix" it — read the spec and
-rebuild.
+Archived 2026-07-30 with no code; do not restore old code to "fix" it — read [SPECS.md](SPECS.md) and rebuild from scratch.
+`SPECS.md` holds the idea, discrimination-score algorithm, data model, concordance matrix, and 7 defects; nothing loads this repo.
+Deleted implementation and 54 MB dataset remain in git history at `d43c28c` (`git show d43c28c:src/lib/votingAnalyzer.ts`).
 
 <!-- routing:start -->
 ## Routing
